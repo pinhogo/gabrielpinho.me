@@ -1,0 +1,152 @@
+{
+  "_instrucoes": "Edite este arquivo JSON para preencher toda a home do gabrielpinho.me (exceto o Garden CLI Chat). Duplique qualquer objeto dentro das listas para adicionar outra seção/item.",
+  "identity": {
+    "brand": "gabrielpinho.me",
+    "statusText": "online",
+    "institution": "aqui vai a instituição (ex: PUCRS)",
+    "name": "aqui vai o titulo (seu nome)",
+    "role": "/ aqui vai o subtitulo (seu cargo)",
+    "bio": "teste — aqui vai a sua bio / descrição principal exibida na janela 01 / IDENTITY.",
+    "stack": [
+      "teste",
+      "aqui vai uma tecnologia",
+      "aqui adiciona outra seção"
+    ],
+    "cvUrl": "https://aqui-vai-o-link-do-cv.exemplo",
+    "cvLabel": "aqui vai o texto do botão (ex: Baixar CV)",
+    "githubHandle": "@pinhogo",
+    "githubUrl": "https://github.com/pinhogo",
+    "email": "contato@gabrielpinho.me",
+    "timezone": "UTC-03:00 / BR"
+  },
+  "projectsSummaryLabel": "teste / aqui vai o resumo de repositórios",
+  "projects": [
+    {
+      "id": "projeto-teste-1",
+      "tabLabel": "teste",
+      "name": "aqui vai o titulo",
+      "subtitle": "aqui vai o subtitulo do projeto",
+      "description": "teste — aqui vai a descrição detalhada do projeto exibida no painel Inspector.",
+      "stage": "prod",
+      "stageLabel": "Em Produção",
+      "onlineStatus": "ONLINE",
+      "versionLabel": "teste / v1.0",
+      "uptimeLabel": "aqui vai uma métrica",
+      "previewFile": "preview :: teste / arquivo.ts",
+      "previewMeta": "UTF-8 // teste",
+      "codeLines": [
+        {
+          "tokens": [
+            {
+              "text": "// aqui vai o código de exemplo do projeto",
+              "tone": "comment"
+            }
+          ]
+        },
+        {
+          "tokens": [
+            { "text": "const ", "tone": "keyword" },
+            { "text": "projeto", "tone": "type" },
+            { "text": " = ", "tone": "plain" },
+            { "text": "\"aqui vai o titulo\"", "tone": "tag" }
+          ]
+        }
+      ],
+      "highlights": [
+        "Em Produção",
+        "aqui vai um destaque",
+        "teste"
+      ],
+      "stack": [
+        "teste",
+        "aqui vai a stack"
+      ],
+      "liveUrl": "https://aqui-vai-o-link-do-projeto.exemplo",
+      "repoUrl": "https://aqui-vai-o-link-do-repositorio.exemplo"
+    },
+    {
+      "id": "projeto-teste-2",
+      "tabLabel": "aqui adiciona outra seção",
+      "name": "aqui adiciona outra seção (outro projeto)",
+      "subtitle": "aqui vai o subtitulo do segundo projeto",
+      "description": "Duplique este bloco no JSON para adicionar quantos projetos quiser nas abas.",
+      "stage": "dev",
+      "stageLabel": "Em Dev",
+      "onlineStatus": "STAGING",
+      "versionLabel": "teste / v0.1",
+      "uptimeLabel": "Em desenvolvimento",
+      "previewFile": "preview :: outro-projeto / index.ts",
+      "previewMeta": "UTF-8 // teste",
+      "codeLines": [
+        {
+          "tokens": [
+            {
+              "text": "// aqui adiciona outra seção de código",
+              "tone": "comment"
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        "Em Dev",
+        "teste"
+      ],
+      "stack": [
+        "teste"
+      ],
+      "liveUrl": "https://aqui-vai-o-link.exemplo",
+      "repoUrl": "https://aqui-vai-o-link-do-github.exemplo"
+    }
+  ],
+  "changelog": [
+    {
+      "id": "nota-teste-1",
+      "maturity": "sprout",
+      "maturityLabel": "Broto",
+      "title": "aqui vai o titulo da nota ou artigo",
+      "related": "teste / categoria",
+      "category": "Tech",
+      "updatedAt": "01 jan 2026",
+      "summary": "teste — aqui vai o resumo que aparece ao clicar na linha da tabela."
+    },
+    {
+      "id": "nota-teste-2",
+      "maturity": "evergreen",
+      "maturityLabel": "Perene",
+      "title": "aqui adiciona outra seção (outra nota)",
+      "related": "PUCRS / teste",
+      "category": "PUCRS",
+      "updatedAt": "02 jan 2026",
+      "summary": "Duplique este objeto no JSON para adicionar mais notas ou artigos no Changelog."
+    }
+  ],
+  "resources": [
+    {
+      "id": "recurso-teste-1",
+      "filename": "teste.sh",
+      "description": "aqui vai a descrição do script ou cheatsheet",
+      "extension": ".sh",
+      "actionType": "copy",
+      "size": "1.0 KB",
+      "copyPayload": "echo \"teste — aqui vai o conteúdo copiado ao clicar em copy\""
+    },
+    {
+      "id": "recurso-teste-2",
+      "filename": "aqui-vai-o-arquivo.pdf",
+      "description": "aqui vai o link de download do arquivo",
+      "extension": ".pdf",
+      "actionType": "download",
+      "size": "100 KB",
+      "downloadUrl": "https://aqui-vai-o-link-de-download.exemplo"
+    },
+    {
+      "id": "recurso-teste-3",
+      "filename": "aqui-adiciona-outra-secao.md",
+      "description": "Duplique este bloco no JSON para adicionar outro recurso",
+      "extension": ".md",
+      "actionType": "copy",
+      "size": "2.0 KB",
+      "copyPayload": "# aqui adiciona outra seção"
+    }
+  ]
+}
